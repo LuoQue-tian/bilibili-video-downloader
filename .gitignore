@@ -1,0 +1,11 @@
+cookie.txt
+cookies.txt
+downloads/
+.bili_dl_tmp/
+__pycache__/
+*.pyc
+_build/
+_build_cli/
+dist/
+*.lnk
+github-publish/
